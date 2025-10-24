@@ -12,7 +12,6 @@ import java.util.*;
 public class Rectangle extends GraphicObject
 {
     @Override
-    
     void draw()
     {
         System.out.println("Drawing a Rectangle");
@@ -26,3 +25,4 @@ public class Rectangle extends GraphicObject
     
     
 }
+
